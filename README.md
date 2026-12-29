@@ -24,7 +24,7 @@ Location  : Mumbai, Maharashtra, India
 Degree    : B.E. Computer Engineering (2023 - 2027)
 CGPA      : 8.54 / 10
 Focus     : AI/ML, Software Engineering, Data Analytics
-Currently : Building projects and practising DSA in Java
+
 ```
 
 ---
