@@ -39,6 +39,12 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 <p><code>Python</code> <code>Flask</code> <code>MongoDB</code> <code>Gemini API</code></p><br/><br/><a href="https://github.com/ALok84S/Agri-Assistant">View code →</a>
 </td>
 <td width="50%" valign="top">
+<h3>📈 VORTEX-AI</h3>
+<p>TimeGAN experiments on NIFTY-50 data to generate and evaluate synthetic financial time series.</p>
+<p><code>Python</code> <code>Deep Learning</code> <code>TimeGAN</code></p>
+</td>
+</tr>
+<td width="50%" valign="top">
 <h3>🎓 CGPA Calculator</h3>
 <p>Firefox and Edge extension that reads marks from the college portal and calculates results by semester.</p>
 <p><code>JavaScript</code> <code>Browser Extension</code></p><br/><br/><a href="https://github.com/ALok84S/SGPA-final">View code →</a>
@@ -67,12 +73,6 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 <p>Application review with rule-based validation and human-in-the-loop decisions.</p>
 <p><code>Python</code> <code>Streamlit</code> <code>SQLite</code></p><br/><br/><a href="https://github.com/ALok84S/brasswork-ai-review">View code →</a>
 </td>
-<td width="50%" valign="top">
-<h3>📈 VORTEX-AI</h3>
-<p>TimeGAN experiments on NIFTY-50 data to generate and evaluate synthetic financial time series.</p>
-<p><code>Python</code> <code>Deep Learning</code> <code>TimeGAN</code></p>
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 <h3>🤖 Aster Row Support Agent</h3>
