@@ -73,13 +73,11 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 <p>Application review with rule-based validation and human-in-the-loop decisions.</p>
 <p><code>Python</code> <code>Streamlit</code> <code>SQLite</code></p><br/><br/><a href="https://github.com/ALok84S/brasswork-ai-review">View code →</a>
 </td>
-<tr>
 <td width="50%" valign="top">
 <h3>🤖 Aster Row Support Agent</h3>
 <p>Support agent built for an AI agent internship assessment.</p>
 <p><code>Python</code> <code>Streamlit</code> <code>LLM</code></p><br/><br/><a href="https://github.com/ALok84S/aster-row-support-agent">View code →</a>
 </td>
-</tr>
 </table>
 
 **More:** [CGPA Calculator web app](https://cgpa-calculator-app-pi.vercel.app) · [Agri-Assistance DevOps (Docker, Kubernetes)](https://github.com/ALok84S/DevOps_Mini_project) · Py Lab, a Python learning platform · Java shopping and course platform (Servlets, JDBC, Spring Boot)
@@ -102,10 +100,12 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 
 | | |
 |---|---|
-| 📱 Instagram User Analytics | ⚙️ Operation & Metric Analytics |
-| 👥 Hiring Process Analytics | 🎬 IMDb Movie Analysis |
-| 🏦 Bank Loan Case Study | 🚗 Impact of Car Features |
-| 📞 ABC Call Volume Trend | 📈 End-to-End Data Analytics Process |
+| 📱 [Instagram User Analytics](PASTE_LINK_1) | ⚙️ [Operation & Metric Analytics](PASTE_LINK_2) |
+| 👥 [Hiring Process Analytics](PASTE_LINK_3) | 🎬 [IMDb Movie Analysis](PASTE_LINK_4) |
+| 🏦 [Bank Loan Case Study](PASTE_LINK_5) | 🚗 [Impact of Car Features](PASTE_LINK_6) |
+| 📞 [ABC Call Volume Trend](PASTE_LINK_7) | 📈 [End-to-End Data Analytics Process](PASTE_LINK_8) |
+
+🔗 **[View my full portfolio]((https://drive.google.com/file/d/1hrTJrSW2syEhSRd3uA_KfHmOZrcabki4/view))**
 
 ---
 
