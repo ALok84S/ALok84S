@@ -39,6 +39,23 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 <p><code>Python</code> <code>Flask</code> <code>MongoDB</code> <code>Gemini API</code></p><br/><br/><a href="https://github.com/ALok84S/Agri-Assistant">View code →</a>
 </td>
 <td width="50%" valign="top">
+<h3>🎓 CGPA Calculator</h3>
+<p>Firefox and Edge extension that reads marks from the college portal and calculates results by semester.</p>
+<p><code>JavaScript</code> <code>Browser Extension</code></p><br/><br/><a href="https://github.com/ALok84S/SGPA-final">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🧠 Brain Tumor Classification</h3>
+<p>Deep learning on MRI images to detect and categorise brain tumors.</p>
+<p><code>Python</code> <code>Keras</code> <code>Computer Vision</code></p><br/><br/><a href="https://github.com/ALok84S/MRI_Classification_using_DLRL">View code →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏠 NivaasBuddy</h3>
+<p>Student housing discovery platform focused on safe housing. Hackathon project.</p>
+<p><code>React</code> <code>Vite</code> <code>Leaflet</code></p><br/><br/><a href="https://github.com/ALok84S/Pixelmania">View code →</a>
+</td>
+<td width="50%" valign="top">
 <h3>⚡ Prowider</h3>
 <p>Assigns each enquiry to exactly three providers, with dashboards updating in about two seconds.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code></p><br/><br/><a href="https://github.com/ALok84S/Prowider">View code →</a>
@@ -58,26 +75,9 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🎓 CGPA Calculator</h3>
-<p>Firefox and Edge extension that reads marks from the college portal and calculates results by semester.</p>
-<p><code>JavaScript</code> <code>Browser Extension</code></p><br/><br/><a href="https://github.com/ALok84S/SGPA-final">View code →</a>
-</td>
-<td width="50%" valign="top">
-<h3>🧠 Brain Tumor Classification</h3>
-<p>Deep learning on MRI images to detect and categorise brain tumors.</p>
-<p><code>Python</code> <code>Keras</code> <code>Computer Vision</code></p><br/><br/><a href="https://github.com/ALok84S/MRI_Classification_using_DLRL">View code →</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h3>🤖 Aster Row Support Agent</h3>
 <p>Support agent built for an AI agent internship assessment.</p>
 <p><code>Python</code> <code>Streamlit</code> <code>LLM</code></p><br/><br/><a href="https://github.com/ALok84S/aster-row-support-agent">View code →</a>
-</td>
-<td width="50%" valign="top">
-<h3>🏠 NivaasBuddy</h3>
-<p>Student housing discovery platform focused on safe housing. Hackathon project.</p>
-<p><code>React</code> <code>Vite</code> <code>Leaflet</code></p><br/><br/><a href="https://github.com/ALok84S/Pixelmania">View code →</a>
 </td>
 </tr>
 </table>
