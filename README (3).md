@@ -1,0 +1,124 @@
+<div align="center">
+
+---
+
+## 👨‍💻 About Me
+
+Final year Computer Engineering student at **Fr. Conceicao Rodrigues College of Engineering, Mumbai**, with Honours in AI & ML. I enjoy taking an idea from problem definition to a working application.
+
+```yaml
+Location  : Mumbai, Maharashtra, India
+Degree    : B.E. Computer Engineering (2023 - 2027)
+CGPA      : 8.54 / 10
+Focus     : AI/ML, Software Engineering, Data Analytics
+Currently : Building projects and practising DSA in Java
+```
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌾 Agri-Assistance</h3>
+<p>AI chatbot for farmers in five languages, with crop market prices from data.gov.in.</p>
+<p><code>Python</code> <code>Flask</code> <code>MongoDB</code> <code>Gemini API</code></p><br/><br/><a href="https://github.com/ALok84S/Agri-Assistant">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>⚡ Prowider</h3>
+<p>Assigns each enquiry to exactly three providers, with dashboards updating in about two seconds.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code></p><br/><br/><a href="https://github.com/ALok84S/Prowider">View code →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧾 Brasswork AI Review</h3>
+<p>Application review with rule-based validation and human-in-the-loop decisions.</p>
+<p><code>Python</code> <code>Streamlit</code> <code>SQLite</code></p><br/><br/><a href="https://github.com/ALok84S/brasswork-ai-review">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>📈 VORTEX-AI</h3>
+<p>TimeGAN experiments on NIFTY-50 data to generate and evaluate synthetic financial time series.</p>
+<p><code>Python</code> <code>Deep Learning</code> <code>TimeGAN</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 CGPA Calculator</h3>
+<p>Firefox and Edge extension that reads marks from the college portal and calculates results by semester.</p>
+<p><code>JavaScript</code> <code>Browser Extension</code></p><br/><br/><a href="https://github.com/ALok84S/SGPA-final">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🧠 Brain Tumor Classification</h3>
+<p>Deep learning on MRI images to detect and categorise brain tumors.</p>
+<p><code>Python</code> <code>Keras</code> <code>Computer Vision</code></p><br/><br/><a href="https://github.com/ALok84S/MRI_Classification_using_DLRL">View code →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 Aster Row Support Agent</h3>
+<p>Support agent built for an AI agent internship assessment.</p>
+<p><code>Python</code> <code>Streamlit</code> <code>LLM</code></p><br/><br/><a href="https://github.com/ALok84S/aster-row-support-agent">View code →</a>
+</td>
+<td width="50%" valign="top">
+<h3>🏠 NivaasBuddy</h3>
+<p>Student housing discovery platform focused on safe housing. Hackathon project.</p>
+<p><code>React</code> <code>Vite</code> <code>Leaflet</code></p><br/><br/><a href="https://github.com/ALok84S/Pixelmania">View code →</a>
+</td>
+</tr>
+</table>
+
+**More:** [CGPA Calculator web app](https://cgpa-calculator-app-pi.vercel.app) · [Agri-Assistance DevOps (Docker, Kubernetes)](https://github.com/ALok84S/DevOps_Mini_project) · Py Lab, a Python learning platform · Java shopping and course platform (Servlets, JDBC, Spring Boot)
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+---
+
+## 📊 Data Analytics Projects
+
+|                             |                                      |
+| --------------------------- | ------------------------------------ |
+| 📱 Instagram User Analytics | ⚙️ Operation & Metric Analytics    |
+| 👥 Hiring Process Analytics | 🎬 IMDb Movie Analysis               |
+| 🏦 Bank Loan Case Study     | 🚗 Impact of Car Features            |
+| 📞 ABC Call Volume Trend    | 📈 End-to-End Data Analytics Process |
+
+---
+
+## 🏆 Leadership & Activities
+
+| Role                | Organisation                 | Period               | Highlight                                             |
+| ------------------- | ---------------------------- | -------------------- | ----------------------------------------------------- |
+| Event Head          | Mozilla Campus Club, CRCE    | Jul 2025 – Jun 2026 | Led 10 volunteers running technical events            |
+| Design Head         | Mozilla Campus Club, CRCE    | Jul 2024 – Jun 2025 | Created 15–20 posters and branding materials         |
+| Student Coordinator | Aavishkar, Mumbai University | 2025                 | Coordinated research team registrations and logistics |
+| Group Leader        | Making the Difference        | 2024                 | Led 10 peers teaching underprivileged children        |
+
+---
+
+## 📜 Certifications
+
+- **Data Analytics with Python**, IIT Roorkee (NPTEL)
+- **Introduction to Machine Learning**, IIT Madras (NPTEL)
+- **Neural Networks for Computer Vision and NLP**, IIT Guwahati (NPTEL)
+- **Human Computer Interaction**, IIIT Delhi (NPTEL)
+- **AWS Academy Graduate: Cloud Architecting**
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="" />
