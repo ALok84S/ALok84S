@@ -98,17 +98,16 @@ Focus     : AI/ML, Software Engineering, Data Analytics
 
 ## 📊 Data Analytics Projects
 
-| | |
-|---|---|
-| 📱 [Instagram User Analytics](PASTE_LINK_1) | ⚙️ [Operation & Metric Analytics](PASTE_LINK_2) |
-| 👥 [Hiring Process Analytics](PASTE_LINK_3) | 🎬 [IMDb Movie Analysis](PASTE_LINK_4) |
-| 🏦 [Bank Loan Case Study](PASTE_LINK_5) | 🚗 [Impact of Car Features](PASTE_LINK_6) |
-| 📞 [ABC Call Volume Trend](PASTE_LINK_7) | 📈 [End-to-End Data Analytics Process](PASTE_LINK_8) |
+<table>
+  <tr><td>📱 Instagram User Analytics</td><td>⚙️ Operation &amp; Metric Analytics</td></tr>
+  <tr><td>👥 Hiring Process Analytics</td><td>🎬 IMDb Movie Analysis</td></tr>
+  <tr><td>🏦 Bank Loan Case Study</td><td>🚗 Impact of Car Features</td></tr>
+  <tr><td>📞 ABC Call Volume Trend</td><td>📈 End-to-End Data Analytics Process</td></tr>
+</table>
 
-🔗 **[View my full portfolio]((https://drive.google.com/file/d/1hrTJrSW2syEhSRd3uA_KfHmOZrcabki4/view))**
+🔗 **[View my full Data Analytics Portfolio](https://drive.google.com/file/d/1hrTJrSW2syEhSRd3uA_KfHmOZrcabki4/view)**
 
 ---
-
 ## 🏆 Leadership & Activities
 
 | Role | Organisation | Period | Highlight |
